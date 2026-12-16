@@ -1,0 +1,1 @@
+Montaje inicial de un pequeño proyecto de prueba para entender funcionamiento 
