@@ -4,6 +4,6 @@ public interface PasswordHasher {
 
     String hash(char[] password);
 
-    void verify(char[] password, String expectedHash);
+    boolean verify(char[] password, String expectedHash);
     
 } 
